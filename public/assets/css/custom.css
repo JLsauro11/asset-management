@@ -1,0 +1,312 @@
+/* ================================
+   RS8 SYSTEM THEME
+================================ */
+
+:root {
+    --rs8-red: #ed1c24;
+    --rs8-dark: #111111;
+    --rs8-black: #050505;
+    --rs8-gray: #f4f6f9;
+    --rs8-border: #e9ecef;
+}
+
+body {
+    background: #f3f5f8 !important;
+    font-family: 'Nunito', sans-serif;
+}
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+#sidebar {
+    background: #ffffff !important;
+    border-right: 1px solid var(--rs8-border) !important;
+}
+
+.sidebar-wrapper {
+    background: #ffffff !important;
+}
+
+/* =====================================================
+   SIDEBAR HEADER
+===================================================== */
+
+.sidebar-header {
+    padding: 25px 28px 10px !important;
+    border-bottom: none !important;
+    min-height: auto !important;
+}
+
+.sidebar-header .d-flex {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+}
+
+.sidebar-header .logo {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+}
+
+.sidebar-header .logo a,
+.rs8-logo-link {
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    width: 100% !important;
+}
+
+/* =====================================================
+   RS8 LOGO
+===================================================== */
+
+#sidebar .sidebar-header .logo img,
+#sidebar .sidebar-header .logo .rs8-sidebar-logo,
+.rs8-sidebar-logo {
+    width: 130px !important;
+    max-width: none !important;
+    min-width: 100px !important;
+    height: auto !important;
+    max-height: none !important;
+    display: block !important;
+    object-fit: contain !important;
+    transition: .25s ease !important;
+}
+
+.rs8-sidebar-logo:hover {
+    transform: scale(1.03) !important;
+}
+
+/* =====================================================
+   TOGGLER
+===================================================== */
+
+.sidebar-header .toggler {
+    margin-left: auto !important;
+}
+
+/* =====================================================
+   SIDEBAR MENU
+===================================================== */
+
+.sidebar-wrapper .menu {
+    margin-top: 15px !important;
+}
+
+.sidebar-wrapper .menu .sidebar-title {
+    color: #111111 !important;
+    font-weight: 800 !important;
+    font-size: 12px !important;
+    letter-spacing: .5px !important;
+}
+
+.sidebar-wrapper .menu .sidebar-item a {
+    color: #1f2937 !important;
+    font-weight: 700 !important;
+    border-radius: 10px !important;
+    transition: .25s !important;
+}
+
+.sidebar-wrapper .menu .sidebar-item a:hover {
+    background: rgba(237, 28, 36, .08) !important;
+    color: var(--rs8-red) !important;
+}
+
+.sidebar-wrapper .menu .sidebar-item.active>a {
+    background: linear-gradient(135deg, #ed1c24, #9d0b10) !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 18px rgba(237, 28, 36, .25) !important;
+}
+
+.sidebar-wrapper .menu .sidebar-item.active i,
+.sidebar-wrapper .menu .sidebar-item.active svg {
+    color: #ffffff !important;
+}
+
+/* =====================================================
+   PAGE TITLE
+===================================================== */
+
+.page-heading h3 {
+    color: #111111;
+    font-weight: 900;
+    position: relative;
+    padding-left: 14px;
+}
+
+.page-heading h3::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 4px;
+    width: 5px;
+    height: 28px;
+    border-radius: 20px;
+    background: var(--rs8-red);
+}
+
+/* =====================================================
+   CARDS
+===================================================== */
+
+.card {
+    border: 0;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(17,17,17,.04);
+}
+
+.card-header {
+    background: #fff;
+    border-bottom: 0;
+}
+
+.card-header h4 {
+    color: #111111;
+    font-weight: 900;
+}
+
+/* =====================================================
+   STATS ICONS
+===================================================== */
+
+.stats-icon {
+    border-radius: 12px !important;
+}
+
+.stats-icon.blue,
+.stats-icon.green,
+.stats-icon.purple {
+    background: linear-gradient(135deg,#ed1c24,#9d0b10)!important;
+}
+
+.stats-icon.red {
+    background: linear-gradient(135deg,#111111,#444444)!important;
+}
+
+.stats-icon i,
+.stats-icon svg {
+    color:#fff!important;
+}
+
+/* =====================================================
+   TEXT
+===================================================== */
+
+.font-extrabold {
+    color:#111111;
+}
+
+/* Ibalik ang default Bootstrap text colors */
+
+.text-primary {
+    color: #0d6efd !important;
+}
+
+.text-success {
+    color: #198754 !important;
+}
+
+.text-warning {
+    color: #ffc107 !important;
+}
+
+.text-danger {
+    color: #dc3545 !important;
+}
+
+.text-info {
+    color: #0dcaf0 !important;
+}
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.btn-primary,
+.btn-info,
+.btn-success,
+.btn-warning {
+    border:0!important;
+    color:#fff!important;
+    font-weight:800;
+    border-radius:10px;
+}
+
+.btn-primary,
+.btn-info,
+.btn-success {
+    background:linear-gradient(135deg,#ed1c24,#9d0b10)!important;
+}
+
+.btn-warning {
+    background:linear-gradient(135deg,#111111,#444444)!important;
+}
+
+/* =====================================================
+   BADGES
+===================================================== */
+
+/* Huwag i-override ang default Bootstrap badge colors */
+.badge.bg-primary {
+    background-color: #0d6efd !important;
+}
+
+.badge.bg-success {
+    background-color: #198754 !important;
+}
+
+.badge.bg-warning {
+    background-color: #ffc107 !important;
+    color: #212529 !important;
+}
+
+.badge.bg-danger {
+    background-color: #dc3545 !important;
+}
+
+.badge.bg-info {
+    background-color: #0dcaf0 !important;
+    color: #212529 !important;
+}
+
+.badge.bg-secondary {
+    background-color: #6c757d !important;
+}
+
+/* =====================================================
+   TABLES
+===================================================== */
+
+.table thead th {
+    color:#111111;
+    font-weight:900;
+}
+
+.table tbody td {
+    vertical-align:middle;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer,
+footer a {
+    color:#6b7280!important;
+}
+
+footer .text-danger {
+    color:var(--rs8-red)!important;
+}
+
+/* =====================================================
+   CHARTS
+===================================================== */
+
+.apexcharts-title-text,
+.apexcharts-legend-text {
+    color:#111111!important;
+}

@@ -148,9 +148,17 @@ class AiSchemaRegistry
                 }
 
                 $related = $relation->getRelated();
+
+                // Some framework traits expose relationships whose backing table is
+                // optional (for example User::notifications() from Notifiable).
+                // Never register those relationships unless the table really exists.
+                if (! Schema::hasTable($related->getTable())) {
+                    continue;
+                }
+
                 $relatedClass = get_class($related);
                 $relatedColumns = $models[$relatedClass]['columns']
-                    ?? (Schema::hasTable($related->getTable()) ? Schema::getColumnListing($related->getTable()) : []);
+                    ?? Schema::getColumnListing($related->getTable());
                 $relatedEntity = $models[$relatedClass]['entity'] ?? Str::singular($related->getTable());
                 $name = $method->getName();
 
